@@ -23,7 +23,7 @@ from sqlalchemy.orm import sessionmaker
 from personality_questionnaire.db.models import Base
 
 if TYPE_CHECKING:
-    from collections.abc import Iterator
+    from collections.abc import Generator
 
     from sqlalchemy.engine.interfaces import DBAPIConnection
     from sqlalchemy.pool import ConnectionPoolEntry
@@ -119,7 +119,7 @@ def init_db(engine: Engine) -> None:
 
 
 @contextmanager
-def session_scope(engine: Engine) -> Iterator[SASession]:
+def session_scope(engine: Engine) -> Generator[SASession]:
     """Yield a transactional session, committing on success.
 
     Args:
