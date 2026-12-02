@@ -7,7 +7,7 @@
         <link rel="canonical" href="https://fodorad.github.io/personality_questionnaire/migration.html">
         <link rel="prefetch" href="_static/logo.svg" as="image">
 
-    <!-- Generated with Sphinx 9.1.0 and Furo 2025.12.19 -->
+    <!-- Generated with Sphinx 9.2.0 and Furo 2025.12.19 -->
         <title>Migrating to 2.0 - personality_questionnaire</title>
       <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=d111a655" />
     <link rel="stylesheet" type="text/css" href="_static/styles/furo.css?v=7bdb33bb" />
@@ -313,7 +313,7 @@
         </div>
         <article role="main" id="furo-main-content">
           <section id="migrating-to-2-0">
-<h1>Migrating to 2.0<a class="headerlink" href="#migrating-to-2-0" title="Link to this heading">¶</a></h1>
+<span id="migrating-to-20"></span><h1>Migrating to 2.0<a class="headerlink" href="#migrating-to-2-0" title="Link to this heading">¶</a></h1>
 <section id="neuroticism-facet-polarity">
 <h2>Neuroticism facet polarity<a class="headerlink" href="#neuroticism-facet-polarity" title="Link to this heading">¶</a></h2>
 <p><strong>What changed.</strong> The three Negative Emotionality facets — Anxiety, Depression and
@@ -377,7 +377,7 @@ define, which is what made them contradict their own domain.</p>
 scores are <strong>unchanged</strong> in every case; only the three facet columns move.</p>
 </section>
 <section id="data-dir-and-project-dir">
-<h2><code class="docutils literal notranslate"><span class="pre">DATA_DIR</span></code> and <code class="docutils literal notranslate"><span class="pre">PROJECT_DIR</span></code><a class="headerlink" href="#data-dir-and-project-dir" title="Link to this heading">¶</a></h2>
+<span id="data_dir-and-project_dir"></span><h2><code class="docutils literal notranslate"><span class="pre">DATA_DIR</span></code> and <code class="docutils literal notranslate"><span class="pre">PROJECT_DIR</span></code><a class="headerlink" href="#data-dir-and-project-dir" title="Link to this heading">¶</a></h2>
 <p>Both now emit a <code class="docutils literal notranslate"><span class="pre">DeprecationWarning</span></code>, and neither resolves usefully from an installed
 wheel — <code class="docutils literal notranslate"><span class="pre">DATA_DIR</span></code> pointed at a <code class="docutils literal notranslate"><span class="pre">data</span></code> directory beside <code class="docutils literal notranslate"><span class="pre">site-packages</span></code> that was
 never shipped, so any installed-package use was already broken.</p>
@@ -388,7 +388,7 @@ never shipped, so any installed-package use was already broken.</p>
 </div>
 </section>
 <section id="domain-scales-as-facet-scales">
-<h2><code class="docutils literal notranslate"><span class="pre">DOMAIN_SCALES_AS_FACET_SCALES</span></code><a class="headerlink" href="#domain-scales-as-facet-scales" title="Link to this heading">¶</a></h2>
+<span id="domain_scales_as_facet_scales"></span><h2><code class="docutils literal notranslate"><span class="pre">DOMAIN_SCALES_AS_FACET_SCALES</span></code><a class="headerlink" href="#domain-scales-as-facet-scales" title="Link to this heading">¶</a></h2>
 <p>Removed. It was never read by any code path, including the tests.</p>
 </section>
 <section id="the-command-line">

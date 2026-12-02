@@ -7,7 +7,7 @@
         <link rel="canonical" href="https://fodorad.github.io/personality_questionnaire/autoapi/personality_questionnaire/core/dbpath/index.html">
         <link rel="prefetch" href="../../../../_static/logo.svg" as="image">
 
-    <!-- Generated with Sphinx 9.1.0 and Furo 2025.12.19 -->
+    <!-- Generated with Sphinx 9.2.0 and Furo 2025.12.19 -->
         <title>personality_questionnaire.core.dbpath - personality_questionnaire</title>
       <link rel="stylesheet" type="text/css" href="../../../../_static/pygments.css?v=d111a655" />
     <link rel="stylesheet" type="text/css" href="../../../../_static/styles/furo.css?v=7bdb33bb" />
@@ -325,16 +325,16 @@ than through the UI layer, matching every other module under <code class="docuti
 <div class="table-wrapper autosummary longtable docutils container">
 <table class="autosummary longtable docutils align-default">
 <tbody>
-<tr class="row-odd"><td><p><a class="reference internal" href="#personality_questionnaire.core.dbpath.scan_databases" title="personality_questionnaire.core.dbpath.scan_databases"><code class="xref py py-obj docutils literal notranslate"><span class="pre">scan_databases</span></code></a>(→ tuple[list[pathlib.Path], ...)</p></td>
+<tr class="row-odd"><td><p><a class="reference internal" href="#personality_questionnaire.core.dbpath.scan_databases" title="personality_questionnaire.core.dbpath.scan_databases"><code class="xref py py-obj docutils literal notranslate"><span class="pre">scan_databases</span></code></a>(directory) → tuple[list[pathlib.Path], list[pathlib.Path]]</p></td>
 <td><p>List a directory's subdirectories and database files, for a picker to show.</p></td>
 </tr>
-<tr class="row-even"><td><p><a class="reference internal" href="#personality_questionnaire.core.dbpath.parent_of" title="personality_questionnaire.core.dbpath.parent_of"><code class="xref py py-obj docutils literal notranslate"><span class="pre">parent_of</span></code></a>(→ pathlib.Path | None)</p></td>
+<tr class="row-even"><td><p><a class="reference internal" href="#personality_questionnaire.core.dbpath.parent_of" title="personality_questionnaire.core.dbpath.parent_of"><code class="xref py py-obj docutils literal notranslate"><span class="pre">parent_of</span></code></a>(directory) → pathlib.Path | None</p></td>
 <td><p>Return a directory's parent, or <code class="docutils literal notranslate"><span class="pre">None</span></code> if already at the filesystem root.</p></td>
 </tr>
-<tr class="row-odd"><td><p><a class="reference internal" href="#personality_questionnaire.core.dbpath.resolve_start_dir" title="personality_questionnaire.core.dbpath.resolve_start_dir"><code class="xref py py-obj docutils literal notranslate"><span class="pre">resolve_start_dir</span></code></a>(→ pathlib.Path)</p></td>
+<tr class="row-odd"><td><p><a class="reference internal" href="#personality_questionnaire.core.dbpath.resolve_start_dir" title="personality_questionnaire.core.dbpath.resolve_start_dir"><code class="xref py py-obj docutils literal notranslate"><span class="pre">resolve_start_dir</span></code></a>(current_url) → pathlib.Path</p></td>
 <td><p>Choose where the database picker should open.</p></td>
 </tr>
-<tr class="row-even"><td><p><a class="reference internal" href="#personality_questionnaire.core.dbpath.is_valid_sqlite_url" title="personality_questionnaire.core.dbpath.is_valid_sqlite_url"><code class="xref py py-obj docutils literal notranslate"><span class="pre">is_valid_sqlite_url</span></code></a>(→ bool)</p></td>
+<tr class="row-even"><td><p><a class="reference internal" href="#personality_questionnaire.core.dbpath.is_valid_sqlite_url" title="personality_questionnaire.core.dbpath.is_valid_sqlite_url"><code class="xref py py-obj docutils literal notranslate"><span class="pre">is_valid_sqlite_url</span></code></a>(url) → bool</p></td>
 <td><p>Whether <code class="docutils literal notranslate"><span class="pre">url</span></code> is a plausible local SQLite URL this app could open.</p></td>
 </tr>
 </tbody>

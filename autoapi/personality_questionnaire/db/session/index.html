@@ -7,7 +7,7 @@
         <link rel="canonical" href="https://fodorad.github.io/personality_questionnaire/autoapi/personality_questionnaire/db/session/index.html">
         <link rel="prefetch" href="../../../../_static/logo.svg" as="image">
 
-    <!-- Generated with Sphinx 9.1.0 and Furo 2025.12.19 -->
+    <!-- Generated with Sphinx 9.2.0 and Furo 2025.12.19 -->
         <title>personality_questionnaire.db.session - personality_questionnaire</title>
       <link rel="stylesheet" type="text/css" href="../../../../_static/pygments.css?v=d111a655" />
     <link rel="stylesheet" type="text/css" href="../../../../_static/styles/furo.css?v=7bdb33bb" />
@@ -326,19 +326,19 @@ migration graph nobody exercises. This is a decision, not an omission: see
 <div class="table-wrapper autosummary longtable docutils container">
 <table class="autosummary longtable docutils align-default">
 <tbody>
-<tr class="row-odd"><td><p><a class="reference internal" href="#personality_questionnaire.db.session.default_database_path" title="personality_questionnaire.db.session.default_database_path"><code class="xref py py-obj docutils literal notranslate"><span class="pre">default_database_path</span></code></a>(→ pathlib.Path)</p></td>
+<tr class="row-odd"><td><p><a class="reference internal" href="#personality_questionnaire.db.session.default_database_path" title="personality_questionnaire.db.session.default_database_path"><code class="xref py py-obj docutils literal notranslate"><span class="pre">default_database_path</span></code></a>() → pathlib.Path</p></td>
 <td><p>Return the path of the default SQLite database.</p></td>
 </tr>
-<tr class="row-even"><td><p><a class="reference internal" href="#personality_questionnaire.db.session.database_url" title="personality_questionnaire.db.session.database_url"><code class="xref py py-obj docutils literal notranslate"><span class="pre">database_url</span></code></a>(→ str)</p></td>
+<tr class="row-even"><td><p><a class="reference internal" href="#personality_questionnaire.db.session.database_url" title="personality_questionnaire.db.session.database_url"><code class="xref py py-obj docutils literal notranslate"><span class="pre">database_url</span></code></a>() → str</p></td>
 <td><p>Resolve the database URL to use.</p></td>
 </tr>
-<tr class="row-odd"><td><p><a class="reference internal" href="#personality_questionnaire.db.session.create_engine_from_env" title="personality_questionnaire.db.session.create_engine_from_env"><code class="xref py py-obj docutils literal notranslate"><span class="pre">create_engine_from_env</span></code></a>(→ sqlalchemy.Engine)</p></td>
+<tr class="row-odd"><td><p><a class="reference internal" href="#personality_questionnaire.db.session.create_engine_from_env" title="personality_questionnaire.db.session.create_engine_from_env"><code class="xref py py-obj docutils literal notranslate"><span class="pre">create_engine_from_env</span></code></a>([url, echo]) → sqlalchemy.Engine</p></td>
 <td><p>Build an engine, creating the SQLite parent directory if needed.</p></td>
 </tr>
-<tr class="row-even"><td><p><a class="reference internal" href="#personality_questionnaire.db.session.init_db" title="personality_questionnaire.db.session.init_db"><code class="xref py py-obj docutils literal notranslate"><span class="pre">init_db</span></code></a>(→ None)</p></td>
+<tr class="row-even"><td><p><a class="reference internal" href="#personality_questionnaire.db.session.init_db" title="personality_questionnaire.db.session.init_db"><code class="xref py py-obj docutils literal notranslate"><span class="pre">init_db</span></code></a>(engine) → None</p></td>
 <td><p>Create any missing tables.</p></td>
 </tr>
-<tr class="row-odd"><td><p><a class="reference internal" href="#personality_questionnaire.db.session.session_scope" title="personality_questionnaire.db.session.session_scope"><code class="xref py py-obj docutils literal notranslate"><span class="pre">session_scope</span></code></a>(...)</p></td>
+<tr class="row-odd"><td><p><a class="reference internal" href="#personality_questionnaire.db.session.session_scope" title="personality_questionnaire.db.session.session_scope"><code class="xref py py-obj docutils literal notranslate"><span class="pre">session_scope</span></code></a>(engine) → collections.abc.Generator[sqlalchemy.orm.Session]</p></td>
 <td><p>Yield a transactional session, committing on success.</p></td>
 </tr>
 </tbody>
@@ -401,7 +401,7 @@ migration graph nobody exercises. This is a decision, not an omission: see
 
 <dl class="py function">
 <dt class="sig sig-object py" id="personality_questionnaire.db.session.session_scope">
-<span class="sig-prename descclassname"><span class="pre">personality_questionnaire.db.session.</span></span><span class="sig-name descname"><span class="pre">session_scope</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">engine</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">sqlalchemy.Engine</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">collections.abc.Iterator</span><span class="p"><span class="pre">[</span></span><span class="pre">sqlalchemy.orm.Session</span><span class="p"><span class="pre">]</span></span></span></span><a class="reference internal" href="../../../../_modules/personality_questionnaire/db/session.html#session_scope"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#personality_questionnaire.db.session.session_scope" title="Link to this definition">¶</a></dt>
+<span class="sig-prename descclassname"><span class="pre">personality_questionnaire.db.session.</span></span><span class="sig-name descname"><span class="pre">session_scope</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">engine</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">sqlalchemy.Engine</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">collections.abc.Generator</span><span class="p"><span class="pre">[</span></span><span class="pre">sqlalchemy.orm.Session</span><span class="p"><span class="pre">]</span></span></span></span><a class="reference internal" href="../../../../_modules/personality_questionnaire/db/session.html#session_scope"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#personality_questionnaire.db.session.session_scope" title="Link to this definition">¶</a></dt>
 <dd><p>Yield a transactional session, committing on success.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>

@@ -7,7 +7,7 @@
         <link rel="canonical" href="https://fodorad.github.io/personality_questionnaire/autoapi/personality_questionnaire/io/index.html">
         <link rel="prefetch" href="../../../_static/logo.svg" as="image">
 
-    <!-- Generated with Sphinx 9.1.0 and Furo 2025.12.19 -->
+    <!-- Generated with Sphinx 9.2.0 and Furo 2025.12.19 -->
         <title>personality_questionnaire.io - personality_questionnaire</title>
       <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=d111a655" />
     <link rel="stylesheet" type="text/css" href="../../../_static/styles/furo.css?v=7bdb33bb" />
@@ -336,28 +336,28 @@ Every file is opened with an explicit encoding and, for CSV, <code class="docuti
 <div class="table-wrapper autosummary longtable docutils container">
 <table class="autosummary longtable docutils align-default">
 <tbody>
-<tr class="row-odd"><td><p><a class="reference internal" href="#personality_questionnaire.io.load_csv" title="personality_questionnaire.io.load_csv"><code class="xref py py-obj docutils literal notranslate"><span class="pre">load_csv</span></code></a>(→ numpy.ndarray)</p></td>
+<tr class="row-odd"><td><p><a class="reference internal" href="#personality_questionnaire.io.load_csv" title="personality_questionnaire.io.load_csv"><code class="xref py py-obj docutils literal notranslate"><span class="pre">load_csv</span></code></a>(csv_path, n_values, conversion_fn) → numpy.ndarray</p></td>
 <td><p>Load a headerless CSV, converting each cell.</p></td>
 </tr>
-<tr class="row-even"><td><p><a class="reference internal" href="#personality_questionnaire.io.load_csv_int" title="personality_questionnaire.io.load_csv_int"><code class="xref py py-obj docutils literal notranslate"><span class="pre">load_csv_int</span></code></a>(→ numpy.ndarray)</p></td>
+<tr class="row-even"><td><p><a class="reference internal" href="#personality_questionnaire.io.load_csv_int" title="personality_questionnaire.io.load_csv_int"><code class="xref py py-obj docutils literal notranslate"><span class="pre">load_csv_int</span></code></a>(csv_path, n_values) → numpy.ndarray</p></td>
 <td><p>Load a headerless CSV of integer responses.</p></td>
 </tr>
-<tr class="row-odd"><td><p><a class="reference internal" href="#personality_questionnaire.io.load_csv_str" title="personality_questionnaire.io.load_csv_str"><code class="xref py py-obj docutils literal notranslate"><span class="pre">load_csv_str</span></code></a>(→ numpy.ndarray)</p></td>
+<tr class="row-odd"><td><p><a class="reference internal" href="#personality_questionnaire.io.load_csv_str" title="personality_questionnaire.io.load_csv_str"><code class="xref py py-obj docutils literal notranslate"><span class="pre">load_csv_str</span></code></a>(csv_path, n_values) → numpy.ndarray</p></td>
 <td><p>Load a headerless CSV of BFI-2 response labels.</p></td>
 </tr>
-<tr class="row-even"><td><p><a class="reference internal" href="#personality_questionnaire.io.load_tsv" title="personality_questionnaire.io.load_tsv"><code class="xref py py-obj docutils literal notranslate"><span class="pre">load_tsv</span></code></a>(→ dict[int, str])</p></td>
+<tr class="row-even"><td><p><a class="reference internal" href="#personality_questionnaire.io.load_tsv" title="personality_questionnaire.io.load_tsv"><code class="xref py py-obj docutils literal notranslate"><span class="pre">load_tsv</span></code></a>(tsv_path) → dict[int, str]</p></td>
 <td><p>Load a tab-separated item table with an <code class="docutils literal notranslate"><span class="pre">ID</span></code>/<code class="docutils literal notranslate"><span class="pre">ITEM</span></code> header.</p></td>
 </tr>
-<tr class="row-odd"><td><p><a class="reference internal" href="#personality_questionnaire.io.save_csv_int" title="personality_questionnaire.io.save_csv_int"><code class="xref py py-obj docutils literal notranslate"><span class="pre">save_csv_int</span></code></a>(→ None)</p></td>
+<tr class="row-odd"><td><p><a class="reference internal" href="#personality_questionnaire.io.save_csv_int" title="personality_questionnaire.io.save_csv_int"><code class="xref py py-obj docutils literal notranslate"><span class="pre">save_csv_int</span></code></a>(csv_path, data) → None</p></td>
 <td><p>Write integer responses to a headerless CSV.</p></td>
 </tr>
-<tr class="row-even"><td><p><a class="reference internal" href="#personality_questionnaire.io.save_csv" title="personality_questionnaire.io.save_csv"><code class="xref py py-obj docutils literal notranslate"><span class="pre">save_csv</span></code></a>(→ None)</p></td>
+<tr class="row-even"><td><p><a class="reference internal" href="#personality_questionnaire.io.save_csv" title="personality_questionnaire.io.save_csv"><code class="xref py py-obj docutils literal notranslate"><span class="pre">save_csv</span></code></a>(csv_path, data) → None</p></td>
 <td><p>Write scores to a headerless CSV.</p></td>
 </tr>
-<tr class="row-odd"><td><p><a class="reference internal" href="#personality_questionnaire.io.save_json" title="personality_questionnaire.io.save_json"><code class="xref py py-obj docutils literal notranslate"><span class="pre">save_json</span></code></a>(→ pathlib.Path)</p></td>
+<tr class="row-odd"><td><p><a class="reference internal" href="#personality_questionnaire.io.save_json" title="personality_questionnaire.io.save_json"><code class="xref py py-obj docutils literal notranslate"><span class="pre">save_json</span></code></a>(json_path, payload) → pathlib.Path</p></td>
 <td><p>Write a mapping as indented JSON.</p></td>
 </tr>
-<tr class="row-even"><td><p><a class="reference internal" href="#personality_questionnaire.io.load_json" title="personality_questionnaire.io.load_json"><code class="xref py py-obj docutils literal notranslate"><span class="pre">load_json</span></code></a>(→ dict)</p></td>
+<tr class="row-even"><td><p><a class="reference internal" href="#personality_questionnaire.io.load_json" title="personality_questionnaire.io.load_json"><code class="xref py py-obj docutils literal notranslate"><span class="pre">load_json</span></code></a>(json_path) → dict</p></td>
 <td><p>Read a JSON mapping.</p></td>
 </tr>
 </tbody>

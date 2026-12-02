@@ -7,7 +7,7 @@
         <link rel="canonical" href="https://fodorad.github.io/personality_questionnaire/autoapi/personality_questionnaire/scoring/index.html">
         <link rel="prefetch" href="../../../_static/logo.svg" as="image">
 
-    <!-- Generated with Sphinx 9.1.0 and Furo 2025.12.19 -->
+    <!-- Generated with Sphinx 9.2.0 and Furo 2025.12.19 -->
         <title>personality_questionnaire.scoring - personality_questionnaire</title>
       <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=d111a655" />
     <link rel="stylesheet" type="text/css" href="../../../_static/styles/furo.css?v=7bdb33bb" />
@@ -342,22 +342,22 @@ participants costs one BLAS call rather than ten thousand Python loops.</p>
 <div class="table-wrapper autosummary longtable docutils container">
 <table class="autosummary longtable docutils align-default">
 <tbody>
-<tr class="row-odd"><td><p><a class="reference internal" href="#personality_questionnaire.scoring.reverse" title="personality_questionnaire.scoring.reverse"><code class="xref py py-obj docutils literal notranslate"><span class="pre">reverse</span></code></a>(→ numpy.ndarray)</p></td>
+<tr class="row-odd"><td><p><a class="reference internal" href="#personality_questionnaire.scoring.reverse" title="personality_questionnaire.scoring.reverse"><code class="xref py py-obj docutils literal notranslate"><span class="pre">reverse</span></code></a>(values, minimum, maximum) → numpy.ndarray</p></td>
 <td><p>Reverse-key responses on a scale bounded by <code class="docutils literal notranslate"><span class="pre">minimum</span></code> and <code class="docutils literal notranslate"><span class="pre">maximum</span></code>.</p></td>
 </tr>
-<tr class="row-even"><td><p><a class="reference internal" href="#personality_questionnaire.scoring.validate_responses" title="personality_questionnaire.scoring.validate_responses"><code class="xref py py-obj docutils literal notranslate"><span class="pre">validate_responses</span></code></a>(→ None)</p></td>
+<tr class="row-even"><td><p><a class="reference internal" href="#personality_questionnaire.scoring.validate_responses" title="personality_questionnaire.scoring.validate_responses"><code class="xref py py-obj docutils literal notranslate"><span class="pre">validate_responses</span></code></a>(questionnaire, answers) → None</p></td>
 <td><p>Check that responses match the instrument's shape and range.</p></td>
 </tr>
-<tr class="row-odd"><td><p><a class="reference internal" href="#personality_questionnaire.scoring.keyed_matrix" title="personality_questionnaire.scoring.keyed_matrix"><code class="xref py py-obj docutils literal notranslate"><span class="pre">keyed_matrix</span></code></a>(→ numpy.ndarray)</p></td>
+<tr class="row-odd"><td><p><a class="reference internal" href="#personality_questionnaire.scoring.keyed_matrix" title="personality_questionnaire.scoring.keyed_matrix"><code class="xref py py-obj docutils literal notranslate"><span class="pre">keyed_matrix</span></code></a>(questionnaire, answers) → numpy.ndarray</p></td>
 <td><p>Reflect every item that some subscale reverse-keys.</p></td>
 </tr>
-<tr class="row-even"><td><p><a class="reference internal" href="#personality_questionnaire.scoring.subscale_means" title="personality_questionnaire.scoring.subscale_means"><code class="xref py py-obj docutils literal notranslate"><span class="pre">subscale_means</span></code></a>(→ numpy.ndarray)</p></td>
+<tr class="row-even"><td><p><a class="reference internal" href="#personality_questionnaire.scoring.subscale_means" title="personality_questionnaire.scoring.subscale_means"><code class="xref py py-obj docutils literal notranslate"><span class="pre">subscale_means</span></code></a>(questionnaire, answers) → numpy.ndarray</p></td>
 <td><p>Compute every subscale mean for every participant in one operation.</p></td>
 </tr>
-<tr class="row-odd"><td><p><a class="reference internal" href="#personality_questionnaire.scoring.score" title="personality_questionnaire.scoring.score"><code class="xref py py-obj docutils literal notranslate"><span class="pre">score</span></code></a>(→ ScoreResult)</p></td>
+<tr class="row-odd"><td><p><a class="reference internal" href="#personality_questionnaire.scoring.score" title="personality_questionnaire.scoring.score"><code class="xref py py-obj docutils literal notranslate"><span class="pre">score</span></code></a>(questionnaire, answers, *[, normalize]) → ScoreResult</p></td>
 <td><p>Score a cohort's responses to one instrument.</p></td>
 </tr>
-<tr class="row-even"><td><p><a class="reference internal" href="#personality_questionnaire.scoring.delta" title="personality_questionnaire.scoring.delta"><code class="xref py py-obj docutils literal notranslate"><span class="pre">delta</span></code></a>(→ PairedScoreResult)</p></td>
+<tr class="row-even"><td><p><a class="reference internal" href="#personality_questionnaire.scoring.delta" title="personality_questionnaire.scoring.delta"><code class="xref py py-obj docutils literal notranslate"><span class="pre">delta</span></code></a>(questionnaire, pre_answers, post_answers, *[, ...]) → PairedScoreResult</p></td>
 <td><p>Score both administrations of a paired instrument and their difference.</p></td>
 </tr>
 </tbody>

@@ -7,7 +7,7 @@
         <link rel="canonical" href="https://fodorad.github.io/personality_questionnaire/autoapi/personality_questionnaire/db/export/index.html">
         <link rel="prefetch" href="../../../../_static/logo.svg" as="image">
 
-    <!-- Generated with Sphinx 9.1.0 and Furo 2025.12.19 -->
+    <!-- Generated with Sphinx 9.2.0 and Furo 2025.12.19 -->
         <title>personality_questionnaire.db.export - personality_questionnaire</title>
       <link rel="stylesheet" type="text/css" href="../../../../_static/pygments.css?v=d111a655" />
     <link rel="stylesheet" type="text/css" href="../../../../_static/styles/furo.css?v=7bdb33bb" />
@@ -341,13 +341,13 @@ several instruments in a single file without inventing empty columns.</p></li>
 <div class="table-wrapper autosummary longtable docutils container">
 <table class="autosummary longtable docutils align-default">
 <tbody>
-<tr class="row-odd"><td><p><a class="reference internal" href="#personality_questionnaire.db.export.record_to_json" title="personality_questionnaire.db.export.record_to_json"><code class="xref py py-obj docutils literal notranslate"><span class="pre">record_to_json</span></code></a>(→ dict[str, Any])</p></td>
+<tr class="row-odd"><td><p><a class="reference internal" href="#personality_questionnaire.db.export.record_to_json" title="personality_questionnaire.db.export.record_to_json"><code class="xref py py-obj docutils literal notranslate"><span class="pre">record_to_json</span></code></a>(repository, session_id) → dict[str, Any]</p></td>
 <td><p>Build the archival JSON form of one record.</p></td>
 </tr>
-<tr class="row-even"><td><p><a class="reference internal" href="#personality_questionnaire.db.export.to_json" title="personality_questionnaire.db.export.to_json"><code class="xref py py-obj docutils literal notranslate"><span class="pre">to_json</span></code></a>(→ list[dict[str, Any]])</p></td>
+<tr class="row-even"><td><p><a class="reference internal" href="#personality_questionnaire.db.export.to_json" title="personality_questionnaire.db.export.to_json"><code class="xref py py-obj docutils literal notranslate"><span class="pre">to_json</span></code></a>(repository, session_ids) → list[dict[str, Any]]</p></td>
 <td><p>Build the archival JSON form of several records.</p></td>
 </tr>
-<tr class="row-odd"><td><p><a class="reference internal" href="#personality_questionnaire.db.export.to_csv" title="personality_questionnaire.db.export.to_csv"><code class="xref py py-obj docutils literal notranslate"><span class="pre">to_csv</span></code></a>(→ str)</p></td>
+<tr class="row-odd"><td><p><a class="reference internal" href="#personality_questionnaire.db.export.to_csv" title="personality_questionnaire.db.export.to_csv"><code class="xref py py-obj docutils literal notranslate"><span class="pre">to_csv</span></code></a>(engine, session_ids, *[, shape]) → str</p></td>
 <td><p>Render records as CSV in the requested shape.</p></td>
 </tr>
 </tbody>

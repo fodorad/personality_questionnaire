@@ -6,7 +6,7 @@
         <link rel="canonical" href="https://fodorad.github.io/personality_questionnaire/_modules/personality_questionnaire/db/session.html">
         <link rel="prefetch" href="../../../_static/logo.svg" as="image">
 
-    <!-- Generated with Sphinx 9.1.0 and Furo 2025.12.19 -->
+    <!-- Generated with Sphinx 9.2.0 and Furo 2025.12.19 -->
         <title>personality_questionnaire.db.session - personality_questionnaire</title>
       <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=d111a655" />
     <link rel="stylesheet" type="text/css" href="../../../_static/styles/furo.css?v=7bdb33bb" />
@@ -327,7 +327,7 @@
 <span class="kn">from</span><span class="w"> </span><span class="nn">personality_questionnaire.db.models</span><span class="w"> </span><span class="kn">import</span> <span class="n">Base</span>
 
 <span class="k">if</span> <span class="n">TYPE_CHECKING</span><span class="p">:</span>
-    <span class="kn">from</span><span class="w"> </span><span class="nn">collections.abc</span><span class="w"> </span><span class="kn">import</span> <span class="n">Iterator</span>
+    <span class="kn">from</span><span class="w"> </span><span class="nn">collections.abc</span><span class="w"> </span><span class="kn">import</span> <span class="n">Generator</span>
 
     <span class="kn">from</span><span class="w"> </span><span class="nn">sqlalchemy.engine.interfaces</span><span class="w"> </span><span class="kn">import</span> <span class="n">DBAPIConnection</span>
     <span class="kn">from</span><span class="w"> </span><span class="nn">sqlalchemy.pool</span><span class="w"> </span><span class="kn">import</span> <span class="n">ConnectionPoolEntry</span>
@@ -437,7 +437,7 @@
 <div class="viewcode-block" id="session_scope">
 <a class="viewcode-back" href="../../../autoapi/personality_questionnaire/db/session/index.html#personality_questionnaire.db.session.session_scope">[docs]</a>
 <span class="nd">@contextmanager</span>
-<span class="k">def</span><span class="w"> </span><span class="nf">session_scope</span><span class="p">(</span><span class="n">engine</span><span class="p">:</span> <span class="n">Engine</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Iterator</span><span class="p">[</span><span class="n">SASession</span><span class="p">]:</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">session_scope</span><span class="p">(</span><span class="n">engine</span><span class="p">:</span> <span class="n">Engine</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Generator</span><span class="p">[</span><span class="n">SASession</span><span class="p">]:</span>
 <span class="w">    </span><span class="sd">"""Yield a transactional session, committing on success.</span>
 
 <span class="sd">    Args:</span>

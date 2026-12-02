@@ -7,7 +7,7 @@
         <link rel="canonical" href="https://fodorad.github.io/personality_questionnaire/design.html">
         <link rel="prefetch" href="_static/logo.svg" as="image">
 
-    <!-- Generated with Sphinx 9.1.0 and Furo 2025.12.19 -->
+    <!-- Generated with Sphinx 9.2.0 and Furo 2025.12.19 -->
         <title>Design decisions - personality_questionnaire</title>
       <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=d111a655" />
     <link rel="stylesheet" type="text/css" href="_static/styles/furo.css?v=7bdb33bb" />
@@ -386,7 +386,7 @@ that, a redirected stream silently receives nothing — which is how the first v
 of the CLI tests passed while asserting on empty strings.</p>
 </section>
 <section id="reliability-is-computed-per-subscale-not-from-scoreresult-keyed">
-<h2>Reliability is computed per subscale, not from <code class="docutils literal notranslate"><span class="pre">ScoreResult.keyed</span></code><a class="headerlink" href="#reliability-is-computed-per-subscale-not-from-scoreresult-keyed" title="Link to this heading">¶</a></h2>
+<span id="reliability-is-computed-per-subscale-not-from-scoreresultkeyed"></span><h2>Reliability is computed per subscale, not from <code class="docutils literal notranslate"><span class="pre">ScoreResult.keyed</span></code><a class="headerlink" href="#reliability-is-computed-per-subscale-not-from-scoreresult-keyed" title="Link to this heading">¶</a></h2>
 <p>Cronbach’s alpha needs items pointing the same direction, so it looks like it should
 reuse <a class="reference internal" href="autoapi/personality_questionnaire/scoring/index.html#personality_questionnaire.scoring.ScoreResult.keyed" title="personality_questionnaire.scoring.ScoreResult.keyed"><code class="xref py py-attr docutils literal notranslate"><span class="pre">keyed</span></code></a> — which already
 reflects every reverse-keyed item. It cannot: <code class="docutils literal notranslate"><span class="pre">keyed</span></code> applies one global mask, built

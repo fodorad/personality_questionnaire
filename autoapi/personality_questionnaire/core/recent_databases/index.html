@@ -7,7 +7,7 @@
         <link rel="canonical" href="https://fodorad.github.io/personality_questionnaire/autoapi/personality_questionnaire/core/recent_databases/index.html">
         <link rel="prefetch" href="../../../../_static/logo.svg" as="image">
 
-    <!-- Generated with Sphinx 9.1.0 and Furo 2025.12.19 -->
+    <!-- Generated with Sphinx 9.2.0 and Furo 2025.12.19 -->
         <title>personality_questionnaire.core.recent_databases - personality_questionnaire</title>
       <link rel="stylesheet" type="text/css" href="../../../../_static/pygments.css?v=d111a655" />
     <link rel="stylesheet" type="text/css" href="../../../../_static/styles/furo.css?v=7bdb33bb" />
@@ -337,13 +337,13 @@ failure here is logged and swallowed rather than blocking a database switch.</p>
 <div class="table-wrapper autosummary longtable docutils container">
 <table class="autosummary longtable docutils align-default">
 <tbody>
-<tr class="row-odd"><td><p><a class="reference internal" href="#personality_questionnaire.core.recent_databases.recent_databases_path" title="personality_questionnaire.core.recent_databases.recent_databases_path"><code class="xref py py-obj docutils literal notranslate"><span class="pre">recent_databases_path</span></code></a>(→ pathlib.Path)</p></td>
+<tr class="row-odd"><td><p><a class="reference internal" href="#personality_questionnaire.core.recent_databases.recent_databases_path" title="personality_questionnaire.core.recent_databases.recent_databases_path"><code class="xref py py-obj docutils literal notranslate"><span class="pre">recent_databases_path</span></code></a>() → pathlib.Path</p></td>
 <td><p>Return where the most-recently-used database list is stored.</p></td>
 </tr>
-<tr class="row-even"><td><p><a class="reference internal" href="#personality_questionnaire.core.recent_databases.load_recent" title="personality_questionnaire.core.recent_databases.load_recent"><code class="xref py py-obj docutils literal notranslate"><span class="pre">load_recent</span></code></a>(→ list[str])</p></td>
+<tr class="row-even"><td><p><a class="reference internal" href="#personality_questionnaire.core.recent_databases.load_recent" title="personality_questionnaire.core.recent_databases.load_recent"><code class="xref py py-obj docutils literal notranslate"><span class="pre">load_recent</span></code></a>([path]) → list[str]</p></td>
 <td><p>Return remembered database URLs, most-recently-used first.</p></td>
 </tr>
-<tr class="row-odd"><td><p><a class="reference internal" href="#personality_questionnaire.core.recent_databases.remember_database" title="personality_questionnaire.core.recent_databases.remember_database"><code class="xref py py-obj docutils literal notranslate"><span class="pre">remember_database</span></code></a>(→ list[str])</p></td>
+<tr class="row-odd"><td><p><a class="reference internal" href="#personality_questionnaire.core.recent_databases.remember_database" title="personality_questionnaire.core.recent_databases.remember_database"><code class="xref py py-obj docutils literal notranslate"><span class="pre">remember_database</span></code></a>(url[, path]) → list[str]</p></td>
 <td><p>Move <code class="docutils literal notranslate"><span class="pre">url</span></code> to the front of the recent list, capped and de-duplicated.</p></td>
 </tr>
 </tbody>
