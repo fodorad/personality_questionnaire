@@ -10,6 +10,13 @@ Commits.
 
 ---
 
+## [2.7.1](https://github.com/fodorad/personality_questionnaire/compare/v2.7.0...v2.7.1) (2026-12-02)
+
+
+### Bug Fixes
+
+* **db:** annotate session_scope as Generator for ty 1.0 ([#32](https://github.com/fodorad/personality_questionnaire/issues/32)) ([1d2822a](https://github.com/fodorad/personality_questionnaire/commit/1d2822a98c1d68d6b1c673268432b0127b10e8e2))
+
 ## [2.7.0](https://github.com/fodorad/personality_questionnaire/compare/v2.6.0...v2.7.0) (2026-09-09)
 
 
